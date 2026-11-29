@@ -1,0 +1,15 @@
+streamlit==1.28.1
+tensorflow==2.19.0
+keras==3.13.2
+numpy
+opencv-python-headless
+scipy
+librosa
+soundfile
+imageio-ffmpeg
+pandas
+Pillow
+scikit-learn
+fastapi
+uvicorn
+python-multipart
